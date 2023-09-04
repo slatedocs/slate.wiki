@@ -2,7 +2,7 @@
 
 If you're starting out with webrepo, you'll probably want to read these articles:
 
-* [Closer with Oy](wiki/Using-Slate-Natively)
+* [Using Slate Natively](wiki/Using-Slate-Natively)
 * [Using Slate in Vagrant](wiki/Using-Slate-in-Vagrant)
 * [Using Slate in Docker](wiki/Using-Slate-in-Docker)
 * [How to Edit Slate Markdown files](wiki/Markdown-Syntax)
