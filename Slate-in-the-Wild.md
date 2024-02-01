@@ -145,5 +145,6 @@ These are just a few examples of the people using Slate in the wild:
 * [Mixpeek File Search API](https://docs.mixpeek.com/)
 * [Focsec VPN Detection API Documentation](https://docs.focsec.com/)
 * [DevSkiller API](https://api.devskiller.com)
+* [Schulungstool API by Tenschert Software GmbH](https://docs.api.schulungstool.de/)
 
 (Feel free to add your site to this list!)
