@@ -1,40 +1,56 @@
-### Getting Started
+ <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTT6KajqLTWHtTo6IGAvWSrRetJU_fCTeLJGg&s" alt="Our Team / Project">
 
-If you're starting out with webrepo, you'll probably want to read these articles:
+  <h1> April 2025, we are facing financial problems
 
-* [Using Slate Natively](wiki/Using-Slate-Natively)
-* [Using Slate in Vagrant](wiki/Using-Slate-in-Vagrant)
-* [Using Slate in Docker](wiki/Using-Slate-in-Docker)
-* [How to Edit Slate Markdown files](wiki/Markdown-Syntax)
-* [Publishing with Slate](wiki/Deploying-Slate) — Either to Github Pages, or your own server.
-* [Github Pages Custom Domain Names with Slate](wiki/Deploying-Slate#custom-domains-with-github)
-* [FAQ](https://github.com/slatedocs/slate/wiki/Frequently-Asked-Questions)
+ We're a small team building open-source for everyone</h1>
 
-### The Table of Contents
+  <p>Hey! We're 9 developers and designers building something we believe in — free, open tools made to help real people.</p>
+  <p>We've been working on this project in our spare time, late at night, on weekends. It's grown into something bigger than we ever expected.</p>
+  <p>But now... we're hitting a wall.</p>
 
-* [Changing the Logo](wiki/Changing-the-Logo-and-adding-Images)
-* [Deeper Nesting](wiki/Deeper-Nesting)
-* [Editing the Links Below the ToC](wiki/External-Links-in-the-ToC)
-* [Using the same Link for Several Menu Items](wiki/Using-the-same-link-for-several-menu-items)
+  <h1>💸 Why we need help</h1>
 
-### The Language Tabs
+  <p>Hosting, tools, testing — it all costs. And right now, we're running on passion alone. Some of us are burning out. Some are considering dropping out just to stay afloat.</p>
+  <p>We don't want that. We want to keep building. For you. For everyone.</p>
 
-* [How Language Tabs Work](wiki/Customizing-the-Language-Tabs#how-the-language-tabs-work)
-* [Disabling the Language Tabs](wiki/Customizing-the-Language-Tabs#disabling-the-language-tabs)
-* [Custom Tab Names](wiki/Customizing-the-Language-Tabs#language-tab-display-names)
-* [Always Visible Code Blocks](wiki/Customizing-the-Language-Tabs#always-visible-code-blocks) — For instance, if you want `json` code blocks to be visible no matter which tab is selected.
-* [Multiple Tabs per Programming Language](wiki/Multiple-language-tabs-per-programming-language)
+  <h1> Support us if you can</h1>
 
-### Customizations
+  <p>If our project helped you — or if you just believe in open-source — please consider supporting us.</p>
+  
+# ❤️ Support Our Open-Source Project
 
- * [Changing the font](wiki/Changing-the-font)
- * [Adding a favicon](wiki/Adding-a-favicon)
- * [Adding meta tags to your site](wiki/Adding-meta-tags-to-your-site)
+## Bitcoin (BTC)
+**Address:**  
+`bc1qm0mwdqqnflahn5rvjzhwexdpg7ehqcmv6nz6ve`
 
-### Advanced
+## Ethereum (ETH)
+**Address:**  
+`0x55e210c2e4E59F3Ff61d80d326922a7c899D1600`
 
-* [Editing Slate's General Appearance](wiki/Custom-Slate-Themes)
-* [Updating Slate to the newest version](wiki/Updating-Slate)
-* [Internationalization](wiki/Internationalization)
-* [Using Includes](wiki/Using-Includes)
-* [Using Variables](wiki/Using-global-variables)
+## USDT (TRC20)
+**Address:**  
+`TSbcfj5jbjsjhtGYoStynS6sQHVkYcgxCn`
+
+## USDT (ERC20)
+**Address:**  
+`0x55e210c2e4E59F3Ff61d80d326922a7c899D1600`
+
+## BNB Smart Chain (BEP20)
+**Address:**  
+`0x55e210c2e4E59F3Ff61d80d326922a7c899D1600`
+
+## Litecoin (LTC)
+**Address:**  
+`LhtaLLebncPRBSQFHLqYL1xvEe6Lo7x891`
+
+## Solana (SOL)
+**Address:**  
+`2xmmxL8DPNu5dUH84iBWTGXFRbWmUc1fp8L4YEx7bLRZ`
+
+
+  
+**Even a small donation helps us stay alive and keep improving. No pressure. Just thanks for being here.**
+
+  
+<p>The Dev Team — We work for you, thank you for your support!
+</p> 
