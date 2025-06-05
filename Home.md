@@ -38,3 +38,4 @@ If you're starting out with webrepo, you'll probably want to read these articles
 * [Internationalization](wiki/Internationalization)
 * [Using Includes](wiki/Using-Includes)
 * [Using Variables](wiki/Using-global-variables)
+* [Enable Copy‐to‐Clipboard for Code Samples](wiki/Enable-Copy‐to‐Clipboard-for-Code-Samples)
